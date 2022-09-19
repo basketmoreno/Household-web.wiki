@@ -72,7 +72,7 @@ Some of the functionalities that we are expecting to be able to offer include ch
 | Yaroslav Borovyk  | 1 | 
 | HyeonJiKang       | 1 |
 
-## [Meeting Notes](Meeting Note) <a name="meetings"></a>
+## [Meeting Notes](mmeting-notes) <a name="meetings"></a>
 
 ## The Project Phases <a name="phases"></a>
 ### 1. [Business Process Model](business-process)
