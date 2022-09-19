@@ -34,8 +34,8 @@ Some of the functionalities that we are expecting to be able to offer include ch
 4. Task Management
 
 ## First Iteration <a name="first"></a>
-- Documentation: [Household-Analysis.pdf](uploads/25a2af847cdec8d4eeccf6b4cd57f52b/Household-Analysis.pdf)
-- Presentation: [First_Iteration.pdf](uploads/c645acbb8285939b36901922e063d509/First_Iteration_v2.pdf)
+- Documentation: [Household-Analysis.pdf](https://github.com/0w1modCCY/Household-web/files/9597524/Household-Analysis.pdf)  
+- Presentation: [First_Iteration_v2.pdf](https://github.com/0w1modCCY/Household-web/files/9597527/First_Iteration_v2.pdf)
 
 |     Member   | Points |
 | ------------ | ------ |
@@ -46,8 +46,9 @@ Some of the functionalities that we are expecting to be able to offer include ch
 | HyeonJiKang       | 5 |
 
 ## Second Iteration <a name="second"></a>
-- Documentation: [Architecture_and_Database.pdf](uploads/0ddbd2648740a2fb342146d35469b5ea/Architecture_and_Database.pdf)
-- Presentation: [Second_iteration.pdf](uploads/c4b9f3a9eaa2ce8af5d39b376f72a5ba/Second_iteration.pdf)
+- Documentation: [Architecture_and_Database.pdf](https://github.com/0w1modCCY/Household-web/files/9597542/Architecture_and_Database.pdf)  
+- Presentation: [Second_iteration.pdf](https://github.com/0w1modCCY/Household-web/files/9597546/Second_iteration.pdf)
+
 
 |     Member   | Points |
 | ------------ | ------ |
@@ -58,12 +59,12 @@ Some of the functionalities that we are expecting to be able to offer include ch
 | HyeonJiKang       | 2 |
 
 ## Third Iteration <a name="third"></a>
-- Design Documentation: [DesignEA.pdf](uploads/cbfcbe55ac1c3a457e27183c5417b947/DesignEA.pdf)
-- Presentation: [Third_Iteration.pptx](uploads/0bc4350934cca46774e3802ac580ef5d/Third_Iteration.pptx)
-- Implementation Documentation:[Implementation_Doc.zip](uploads/3a26568d722e4685bb02035c0cef78d6/Implementation_Doc.zip)
-- Implementation Source Code: [household-web-connect-front.zip](uploads/ba29d797914a2d0a8af8d021b7b10424/household-web-connect-front.zip)
+- Design Documentation: [DesignEA.pdf](https://github.com/0w1modCCY/Household-web/files/9597551/DesignEA.pdf)  
+- Presentation: [Third_Iteration.pptx](https://github.com/0w1modCCY/Household-web/files/9597552/Third_Iteration.pptx)  
+- Implementation Documentation: [Implementation_Doc.zip](https://github.com/0w1modCCY/Household-web/files/9597556/Implementation_Doc.zip)  
+- Implementation Source Code: [household-web-connect-front.zip](https://github.com/0w1modCCY/Household-web/files/9597562/household-web-connect-front.zip)  
 - Installation Package: [Link to file in MS Teams](https://campuscvut.sharepoint.com/:u:/s/Team-HouseHold/Ed_pmi3nQIJCkgDmccfWfEMBv3h692zhYyTtMieoU8YCMA?e=kDkZh9)  
-- Installation Guide: [Installation_guide.docx](uploads/9b6a6071858add85294707f16a49620e/Installation_guide.docx)
+- Installation Guide: [Installation_guide.docx](https://github.com/0w1modCCY/Household-web/files/9597564/Installation_guide.docx)
 
 |     Member   | Points |
 | ------------ | ------ |
