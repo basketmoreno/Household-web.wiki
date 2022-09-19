@@ -75,7 +75,7 @@ Some of the functionalities that we are expecting to be able to offer include ch
 ## [Meeting Notes](Meeting Note) <a name="meetings"></a>
 
 ## The Project Phases <a name="phases"></a>
-### 1. [Business Process Model](Business Process)
+### 1. [Business Process Model](business-process)
 ### 2. [Requirements](Requirements)
 ### 3. [Use Cases Model](Use Case Model)
 ### 4. [Domain Model](Domain Model)
