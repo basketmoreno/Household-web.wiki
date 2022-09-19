@@ -76,7 +76,7 @@ Some of the functionalities that we are expecting to be able to offer include ch
 
 ## The Project Phases <a name="phases"></a>
 ### 1. [Business Process Model](business-process)
-### 2. [Requirements](Requirements)
-### 3. [Use Cases Model](Use Case Model)
-### 4. [Domain Model](Domain Model)
-### 5. [Database Model](Database Model)
+### 2. [Requirements](requirements)
+### 3. [Use Cases Model](use-case-model)
+### 4. [Domain Model](domain-model)
+### 5. [Database Model](database-model)
