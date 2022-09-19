@@ -1,5 +1,6 @@
 # HouseHold-Web 
-A project for BIE-SI1.2 and BIE-SP1 courses on the summer semester 2021/2022 at Faculty of Information Technology from Czech Technical University in Prague, Czech Republic 🇨🇿
+A project for BIE-SI1.2 and BIE-SP1 courses on the summer semester 2021/2022 at Faculty of Information Technology from Czech Technical University in Prague, Czech Republic
+
 
 ## Table of contents
 1.  [Project team](#project-team)
